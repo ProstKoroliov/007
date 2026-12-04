@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История Агента 007</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Плавная прокрутка + отступ сверху под высоту шапки */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px; /* подстройте под реальную высоту шапки */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0d0d0d;
+            color: #e0e0e0;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px 40px;
+        }
+
+        /* Шапка (не липкая — чтобы точно не перекрывала разделы) */
+        header {
+            background-color: #1a1a1a;
+            border-bottom: 3px solid #d4af37;
+            padding: 15px 20px;
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.6em;
+            color: #d4af37;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            display: inline-block;
+            text-decoration: none;
+            color: #e0e0e0;
+            font-size: 0.95em;
+            padding: 8px 14px;
+            border: 1px solid #444;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #d4af37;
+            color: #0d0d0d;
+            border-color: #d4af37;
+        }
+
+        main {
+            padding-top: 30px;
+        }
+
+        section {
+            background-color: #161616;
+            padding: 25px 30px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #d4af37;
+            /* Отступ сверху, чтобы при переходе по якорю заголовок был виден */
+            scroll-margin-top: 90px;
+        }
+
+        h2 {
+            color: #d4af37;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+            background-color: #1a1a1a;
+            color: #888;
+            font-size: 0.9em;
+            border-top: 3px solid #d4af37;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Агент 007</h1>
+            <nav>
+                <ul>
+                    <li><a href="#intro">Введение</a></li>
+                    <li><a href="#films">Фильмы</a></li>
+                    <li><a href="#games">Игры</a></li>
+                    <li><a href="#best">Лучший Бонд</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main>
+            <section id="intro">
+                <h2>Введение</h2>
+                <p>Джеймс Бонд, также известный как агент 007, — это вымышленный персонаж, созданный британским писателем Яном Флемингом в 1953 году. С тех пор он стал одним из самых известных и долгоиграющих персонажей в истории поп-культуры, символом шпионского жанра и британского стиля.</p>
+            </section>
+
+            <section id="films">
+                <h2>Фильмы</h2>
+                <p>Кинематографическая история Бонда началась в 1962 году с фильма «Доктор Ноу». За более чем 60 лет вышло 25 официальных фильмов, в которых роль агента 007 исполняли шесть актеров:</p>
+                <ul>
+                    <li><strong>Шон Коннери</strong> — первый и, по мнению многих, эталонный Бонд (1962–1971, 1983).</li>
+                    <li><strong>Джордж Лэзенби</strong> — единственный фильм «На секретной службе Её Величества» (1969).</li>
+                    <li><strong>Роджер Мур</strong> — самый долгий по времени исполнения роли (1973–1985), привнесший в образ иронию.</li>
+                    <li><strong>Тимоти Далтон</strong> — более жесткий и мрачный Бонд (1987–1989).</li>
+                    <li><strong>Пирс Броснан</strong> — Бонд эпохи 90-х и начала 2000-х (1995–2002).</li>
+                    <li><strong>Дэниел Крейг</strong> — Бонд новой эры, с более глубоким эмоциональным подтекстом (2006–2021).</li>
+                </ul>
+            </section>
+
+            <section id="games">
+                <h2>Игры</h2>
+                <p>Бонд отметился и в мире видеоигр. Самой знаковой стала <em>GoldenEye 007</em> (1997) для Nintendo 64, которая произвела революцию в жанре шутеров от первого лица. Также стоит отметить серию игр от Electronic Arts (например, <em>Nightfire</em>, <em>Everything or Nothing</em>) и игры по мотивам фильмов с Дэниелом Крейгом.</p>
+                <p>Одной из самых ожидаемых новинок является игра <strong>007 First Light</strong> от студии IO Interactive (создателей Hitman). Это самостоятельная история происхождения, которая покажет, как молодой Джеймс Бонд получает статус «00». Релиз запланирован на 2026 год.</p>
+            </section>
+
+            <section id="best">
+                <h2>Кто лучший Бонд?</h2>
+                <p>Вопрос «Кто лучший Бонд?» остается предметом вечных споров среди фанатов. Шон Коннери считается классикой и задал стандарт. Роджер Мур ассоциируется с легкостью и юмором. Пирс Броснан воплотил гламурный образ 90-х. Дэниел Крейг принес в персонажа реализм и физическую достоверность. Однозначного ответа нет — каждый актер отражает дух своей эпохи, и выбор зависит от личных предпочтений зрителя.</p>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 История Агента 007. Сайт создан в образовательных целях.</p>
+    </footer>
+
+</body>
+</html>
